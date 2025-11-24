@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Singh – Portfolio</title>
+
+  <!-- Remix Icon CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body >
+  <!-- Cursor Glow -->
+  <div class="cursor-glow"></div>
+
+  <!-- Navbar -->
+  <header id="navbar">
+    <nav>
+      <h1 class="logo">
+        <span class="logo-icon"><i class="ri-flashlight-line"></i></span>
+        Sahil <span>Singh</span>
+      </h1>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about-box">About</a></li>
+        <li><a href="#skills-services-row">Skills & Services</a></li>
+        <li><a href="#projects-testimonials-row">Projects & Reviews</a></li>
+        <li><a href="#contact-box">Contact</a></li>
+      </ul>
+
+     <button id="theme-toggle" class="theme-btn"> 🌑 </button>
+
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2 class="fade-in">Hello, I'm</h2>
+      <h1 class="name-glow fade-in-delay">Sahil Singh</h1>
+      <h3 id="typing" class="typing"></h3>
+
+      <p class="fade-in">
+        I design and build modern, clean and user-friendly digital experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects-testimonials-row" class="btn ripple">
+          <i class="ri-rocket-line"></i> View Projects
+        </a>
+        <a href="assets/sahil-cv.pdf" download class="btn-outline ripple">
+          <i class="ri-file-download-line"></i> Download CV
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-img floating tilt-card">
+      <div class="img-glow"></div>
+      <img src="sahil-profile.jpg" alt="Sahil Singh" />
+    </div>
+  </section>
+
+  <!-- ABOUT + COUNTERS -->
+  <section id="about-box" class="box fade">
+    <h2 class="section-title">
+      <i class="ri-user-line section-icon"></i>
+      About <span>Me</span>
+    </h2>
+    <p class="section-content">
+      I'm a developer focused on crafting polished digital solutions with smooth UI/UX,
+      animations and clean layouts. I enjoy turning ideas into real, interactive websites.
+    </p>
+
+    <div class="counters-row">
+      <div class="counter-card tilt-card">
+        <div class="icon-circle">
+          <i class="ri-code-box-line"></i>
+        </div>
+        <div class="counter-number" data-target="10">0</div>
+        <p>Projects Completed</p>
+      </div>
+
+      <div class="counter-card tilt-card">
+        <div class="icon-circle">
+          <i class="ri-emotion-happy-line"></i>
+        </div>
+        <div class="counter-number" data-target="5">0</div>
+        <p>Happy Clients</p>
+      </div>
+
+      <div class="counter-card tilt-card">
+        <div class="icon-circle">
+          <i class="ri-cpu-line"></i>
+        </div>
+        <div class="counter-number" data-target="7">0</div>
+        <p>Technologies Mastered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!--  ROW 1: Skills + Services -->
+  <!-- ========================= -->
+  <section id="skills-services-row" class="dual-row">
+
+    <!-- SKILLS BOX -->
+    <section id="skills-box" class="box fade">
+      <h2 class="section-title">
+        <i class="ri-lightbulb-flash-line section-icon"></i>
+        My <span>Skills</span>
+      </h2>
+
+      <div class="skills-grid">
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-html5-line"></i>
+          </div>
+          <span>HTML</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-css3-line"></i>
+          </div>
+          <span>CSS</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-javascript-line"></i>
+          </div>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-reactjs-line"></i>
+          </div>
+          <span>React</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-nodejs-line"></i>
+          </div>
+          <span>Node.js</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-java-line"></i>
+          </div>
+          <span>Java</span>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-terminal-box-line"></i>
+          </div>
+          <span>Linux</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES BOX -->
+    <section id="services-box" class="box fade">
+      <h2 class="section-title">
+        <i class="ri-settings-4-line section-icon"></i>
+        My <span>Services</span>
+      </h2>
+
+      <div class="services-grid">
+        <div class="service-card tilt-card">
+          <div class="icon-circle">
+            <i class="ri-window-line"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>I build responsive, clean and modern websites.</p>
+        </div>
+
+        <div class="service-card tilt-card">
+          <div class="icon-circle">
+            <i class="ri-brush-line"></i>
+          </div>
+          <h3>Frontend Design</h3>
+          <p>Modern UI/UX with smooth animations and effects.</p>
+        </div>
+
+        <div class="service-card tilt-card">
+          <div class="icon-circle">
+            <i class="ri-stack-line"></i>
+          </div>
+          <h3>Full Stack Apps</h3>
+          <p>Complete applications with frontend & backend.</p>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <!-- ======================================== -->
+  <!--  ROW 2: Projects + Testimonials (Reviews) -->
+  <!-- ======================================== -->
+  <section id="projects-testimonials-row" class="dual-row">
+
+    <!-- PROJECTS BOX -->
+    <section id="projects-box" class="box fade">
+      <h2 class="section-title">
+        <i class="ri-layout-3-line section-icon"></i>
+        Featured <span>Projects</span>
+      </h2>
+
+      <div class="project-card tilt-card">
+        <div class="icon-circle small">
+          <i class="ri-heart-pulse-line"></i>
+        </div>
+        <h3>Helping Hands NGO Website</h3>
+        <p>Modern NGO site with donation system.</p>
+        <a href="https://helpinghandsngo.co.in/" target="_blank" class="btn ripple">
+          <i class="ri-external-link-line"></i> Live Demo
+        </a>
+      </div>
+
+      <div class="project-card tilt-card">
+        <div class="icon-circle small">
+          <i class="ri-hand-heart-line"></i>
+        </div>
+        <h3>NGO Donation Landing Page</h3>
+        <p>Beautiful UI with CTA buttons and clean layout.</p>
+        <a href="https://amazing-starlight-f938f9.netlify.app/" target="_blank" class="btn ripple">
+          <i class="ri-external-link-line"></i> Live Demo
+        </a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS BOX -->
+    <section id="testimonials-box" class="box fade">
+      <h2 class="section-title">
+        <i class="ri-chat-smile-2-line section-icon"></i>
+        Client <span>Reviews</span>
+      </h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-user-heart-line"></i>
+          </div>
+          <p>“Beautiful website, delivered quickly!”</p>
+          <h4>— Helping Hands NGO</h4>
+        </div>
+
+        <div class="testimonial-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-user-star-line"></i>
+          </div>
+          <p>“Clean UI and great animations!”</p>
+          <h4>— Project Owner</h4>
+        </div>
+
+        <div class="testimonial-card tilt-card">
+          <div class="icon-circle small">
+            <i class="ri-user-smile-line"></i>
+          </div>
+          <p>“Very professional. Highly recommended.”</p>
+          <h4>— Client</h4>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <!-- CONTACT FORM BOX -->
+  <section id="contact-box" class="box fade">
+    <h2 class="section-title">
+      <i class="ri-mail-send-line section-icon"></i>
+      Contact <span>Me</span>
+    </h2>
+
+   <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+
+    <!-- Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="86c6b227-bb37-47f9-a0a5-711349fdba97">
+
+    <div class="input-row">
+
+        <div class="input-group">
+            <span class="input-icon"><i class="ri-user-line"></i></span>
+            <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+
+        <div class="input-group">
+            <span class="input-icon"><i class="ri-mail-line"></i></span>
+            <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+
+    </div>
+
+    <div class="input-group full">
+        <span class="input-icon"><i class="ri-chat-4-line"></i></span>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+
+    <button class="btn ripple" type="submit">
+        <i class="ri-send-plane-2-line"></i> Send Message
+    </button>
+
+</form>
+
+
+    <div class="contact-links">
+      <a href="mailto:ssinghr100@gmail.com"><i class="ri-mail-line"></i> Email</a>
+      <a href="https://github.com/ssinghravan" target="_blank"><i class="ri-github-line"></i> GitHub</a>
+      <a href="https://www.linkedin.com/in/sahil-singh-b07555297/" target="_blank"><i class="ri-linkedin-box-line"></i> LinkedIn</a>
+      <a href="https://www.instagram.com/07_sahil_singh/" target="_blank"><i class="ri-instagram-line"></i> Instagram</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p><i class="ri-copyright-line"></i> 2025 Sahil Singh | All Rights Reserved</p>
+   
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
